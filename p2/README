@@ -1,0 +1,53 @@
+# Half Adder using Verilog
+
+## Introduction
+
+A Half Adder is a combinational logic circuit that performs the addition of two
+single-bit binary numbers. It produces two outputs:
+
+- Sum
+- Carry
+
+## Truth Table
+
+| A | B | Sum | Carry |
+|---|---|-----|-------|
+| 0 | 0 |  0  |   0   |
+| 0 | 1 |  1  |   0   |
+| 1 | 0 |  1  |   0   |
+| 1 | 1 |  0  |   1   |
+
+## Boolean Equations
+
+Sum = A XOR B
+
+Carry = A AND B
+
+## Project Files
+
+- half_adder.v        : Verilog source code
+- tb_half_adder.v     : Testbench
+- simulation_output.txt : Simulation result
+- waveform.png        : Waveform screenshot
+
+## Tools Used
+
+- Verilog HDL
+- Icarus Verilog
+- GTKWave
+
+## Compilation
+
+iverilog -o halfadder half_adder.v tb_half_adder.v
+
+## Simulation
+
+vvp halfadder
+
+## View Waveform
+
+gtkwave half_adder.vcd
+
+## Result
+
+The simulation verifies all four possible input combinations of a Half Adder.
